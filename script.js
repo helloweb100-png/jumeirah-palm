@@ -8,7 +8,7 @@
   window.__jpOk = true;
 
   /* ---------- Única constante de WhatsApp ---------- */
-  const WHATSAPP_NUMERO = "7774402949";
+  const WHATSAPP_NUMERO = "7778278627";
 
   const MSG = {
     header: "Hola, quiero reservar mi lugar para el viaje a Dubái y Abu Dabi (16–23 de marzo de 2027). ¿Me pueden dar más información?",
